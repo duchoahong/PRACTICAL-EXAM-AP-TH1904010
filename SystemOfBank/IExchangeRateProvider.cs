@@ -1,0 +1,4 @@
+interface IExchangeRateProvider
+{
+    decimal GetUsdToVnd();
+}
